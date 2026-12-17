@@ -1,0 +1,13 @@
+paths:
+  raw: data/raw
+  processed: data/processed
+  outputs: outputs
+
+scrape:
+  user_agent: asset-risk-bot/0.1
+  delay_seconds: 2
+
+heat:
+  threshold_c: 30
+  baseline: [1981, 2000]
+  future: [2041, 2060]   # 20-year window centred on 2050
